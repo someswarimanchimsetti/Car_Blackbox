@@ -1,0 +1,16 @@
+
+# MPLAB X generated files
+build/
+dist/
+nbproject/private/
+
+# Compiled files
+*.o
+*.elf
+*.hex
+*.map
+*.cof
+
+# Temporary files
+*.tmp
+*.bak
